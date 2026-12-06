@@ -13,7 +13,7 @@ Full Stack Software Developer focused on designing and building scalable web and
 
 ### Technologies
 
-<a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,django&perline=9" height="32" alt="Technologies"></a>
+<a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,express,django&perline=10" height="32" alt="Technologies"></a>
 
 ### GitHub Stats
 
