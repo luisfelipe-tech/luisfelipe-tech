@@ -1,4 +1,4 @@
-# 🧑🏻‍💻 Luis Felipe
+# Luis Felipe
 
 **Desenvolvedor FullStack**
 
