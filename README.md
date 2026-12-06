@@ -12,4 +12,4 @@
 
 ## Linguagens e Tecnologias
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,django&perline=9" height="32" alt="Tecnologias">
+<a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,django&perline=9" height="32" alt="Tecnologias"></a>
