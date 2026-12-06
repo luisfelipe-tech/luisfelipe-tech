@@ -18,3 +18,18 @@ jobs:
         with:
           USERNAME: luisfelipe-tech
           THEME: tokyonight
+
+      - name: Generate Top Languages Card
+        uses: bokub/github-readme-stats-action@v1.0.0
+        with:
+          token: ${{ secrets.GH_TOKEN }}
+          options: 'username=luisfelipe-tech&layout=compact&langs_count=8&theme=tokyonight&hide_border=true'
+          path: 'profile-summary-card-output/tokyonight/top-langs.svg'
+
+      - name: Commit Top Languages Card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output/tokyonight/top-langs.svg
+          git diff --staged --quiet || git commit -m "Update top languages card"
+          git push
