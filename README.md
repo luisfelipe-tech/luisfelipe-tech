@@ -13,3 +13,10 @@
 ## Linguagens e Tecnologias
 
 <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,django&perline=9" height="32" alt="Tecnologias"></a>
+
+## 📊 Estatísticas
+
+<p align="left">
+  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api?username=luisfelipe-tech&show_icons=true&theme=github_dark&hide_border=true&locale=pt-br" height="165" alt="Estatísticas do GitHub"></a>
+  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=luisfelipe-tech&layout=compact&langs_count=6&theme=github_dark&hide_border=true&locale=pt-br" height="165" alt="Linguagens mais usadas"></a>
+</p>
