@@ -1,6 +1,3 @@
-# Luis Felipe
-
-
 ## Contato
 
 <p align="left">
@@ -15,9 +12,10 @@
 <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,django&perline=9" height="32" alt="Tecnologias"></a>
 
 
-## 📊 Estatísticas
+## Estatisticas
 
-<p align="left">
-  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://raw.githubusercontent.com/luisfelipe-tech/github-stats/master/generated/overview.svg" height="165" alt="Visão geral do GitHub"></a>
-  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://raw.githubusercontent.com/luisfelipe-tech/github-stats/master/generated/languages.svg" height="165" alt="Linguagens mais usadas"></a>
+  <img align="left" alt="Linguagens mais usadas" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luisfelipe-tech&theme=tokyonight" />
 </p>
+
+
+  <img align="left" alt="Estatísticas do GitHub" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luisfelipe-tech&theme=tokyonight" />
