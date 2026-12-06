@@ -1,6 +1,7 @@
 ## Luis Felipe
 
-Atuo na construção de aplicações web e mobile completas, APIs RESTful e interfaces reativas. Transformo regras de negócio em código limpo, tipado e desacoplado, aplicando boas práticas de segurança, autenticação, testes automatizados e integração contínua (CI/CD) com foco em performance e manutenibilidade.
+Full Stack Software Developer focused on architecting and building scalable web and mobile applications, resilient RESTful APIs, and reactive user interfaces. I translate complex business logic into clean, strongly-typed, and decoupled code, applying security best practices, authentication, automated testing, and CI/CD pipelines with a strong focus on performance and high availability.
+
 ### Contato
 
 <p align="left">
