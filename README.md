@@ -18,8 +18,7 @@
 
 ### Estatisticas
 
-  <img align="left" alt="Linguagens mais usadas" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luisfelipe-tech&theme=tokyonight" />
+<p>
+  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img align="left" alt="Linguagens mais usadas" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=luisfelipe-tech&theme=tokyonight" /></a>
+  <a href="https://github.com/luisfelipe-tech#js-contribution-activity"><img align="left" alt="Estatísticas do GitHub" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luisfelipe-tech&theme=tokyonight" /></a>
 </p>
-
-
-  <img align="left" alt="Estatísticas do GitHub" height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=luisfelipe-tech&theme=tokyonight" />
