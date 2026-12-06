@@ -18,6 +18,6 @@ Full Stack Software Developer focused on designing and building scalable web and
 ### GitHub Stats
 
 <p>
-  <a href="https://github.com/luisfelipe-tech#js-contribution-activity"><img align="left" alt="GitHub Stats" height="200" src="./profile-summary-card-output/tokyonight/3-stats.svg" /></a>
-  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img align="left" alt="Top Languages" height="200" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" /></a>
+  <a href="https://github.com/luisfelipe-tech#js-contribution-activity"><img align="left" alt="GitHub Stats" height="200" src="./profile-summary-card-output/tokyonight/3-stats.svg?v=2" /></a>
+  <a href="https://github.com/luisfelipe-tech?tab=repositories"><img align="left" alt="Top Languages" height="200" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg?v=2" /></a>
 </p>
