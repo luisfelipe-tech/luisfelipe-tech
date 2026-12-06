@@ -1,6 +1,6 @@
 ## Luis Felipe
 
-
+Desenvolvedor de Software Full Stack atuando na arquitetura e construção de aplicações web e mobile escaláveis, APIs RESTful resilientes e interfaces reativas. Transformo regras de negócio complexas em código limpo, tipado e desacoplado, aplicando boas práticas de segurança, autenticação, testes automatizados e integração contínua (CI/CD) com foco em performance e alta disponibilidade.
 
 ### Contato
 
