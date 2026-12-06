@@ -1,7 +1,5 @@
 # Luis Felipe
 
-**Desenvolvedor FullStack**
-
 
 ## Contato
 
