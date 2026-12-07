@@ -40,3 +40,7 @@ Full Stack Software Developer focused on designing and building scalable web and
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/luisfelipe-tech/luisfelipe-tech/output/github-contribution-grid-snake-dark.svg?v=1" alt="Snake animation" />
+</p>
