@@ -1,5 +1,9 @@
+<p align="right">
+  <a href="README.pt-BR.md">🇧🇷 Ler em Português</a>
+</p>
+
 <a href="https://github.com/luisfelipe-tech">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=2500&color=7AA2F7&vCenter=true&width=835&lines=Prazer%2C+Luis+Felipe.;A+ideia+%C3%A9+o+ponto+de+partida%2C+a+estrutura+%C3%A9+a+assinatura.&v=10" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=2500&color=7AA2F7&vCenter=true&width=835&lines=Nice+to+meet+you%2C+I'm+Luis+Felipe.;The+idea+is+the+starting+point%2C+the+structure+is+the+signature.&v=13" alt="Typing SVG" />
 </a>
 
 Full Stack Software Developer focused on designing and building scalable web and mobile applications, resilient RESTful APIs, and reactive interfaces. I turn complex business rules into clean, well-structured, and decoupled code, applying security best practices, authentication, automated testing, and CI/CD pipelines with a focus on performance and reliability.
