@@ -1,5 +1,5 @@
 <a href="https://github.com/luisfelipe-tech">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=2500&color=7AA2F7&vCenter=true&width=800&lines=Prazer%2C+Luis+Felipe.;A+ideia+%C3%A9+o+ponto+de+partida%2C+a+estrutura+%C3%A9+a+assinatura.&v=17" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=2500&color=7AA2F7&vCenter=true&width=835&lines=Prazer%2C+Luis+Felipe.;A+ideia+%C3%A9+o+ponto+de+partida%2C+a+estrutura+%C3%A9+a+assinatura.&v=18" alt="Typing SVG" />
 </a>
 
 Desenvolvedor de Software Full Stack focado em projetar e construir aplicações web e móveis escaláveis, APIs RESTful resilientes e interfaces reativas. Transformo regras de negócios complexas em código limpo, bem estruturado e dissociado, aplicando as melhores práticas de segurança, autenticação, testes automatizados e pipelines de CI/CD com foco no desempenho e confiabilidade.
