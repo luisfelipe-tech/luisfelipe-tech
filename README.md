@@ -15,7 +15,7 @@ Desenvolvedor de Software Full Stack focado em projetar e construir aplicações
 
 ### Tecnologias
 
-<a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=html,css,js,ts,py,react,angular,nodejs,express,django&perline=10" height="32" alt="Technologies"></a>
+<a href="https://github.com/luisfelipe-tech?tab=repositories"><img src="https://skillicons.dev/icons?i=java,spring,postgres,html,css,js,ts,py,react,angular,nodejs,express,django&perline=10" height="80" alt="Technologies"></a>
 
 ### Estatísticas do GitHub
 
@@ -42,7 +42,7 @@ Desenvolvedor de Software Full Stack focado em projetar e construir aplicações
   <tr>
     <td colspan="2">
       <a href="https://github.com/luisfelipe-tech">
-        <img alt="Snake animation" src="https://raw.githubusercontent.com/luisfelipe-tech/luisfelipe-tech/output/github-contribution-grid-snake-dark.svg" width="100%" />
+        <img alt="Snake animation" src="https://raw.githubusercontent.com/luisfelipe-tech/luisfelipe-tech/output/github-snake-dark.svg" width="100%" />
       </a>
     </td>
   </tr>
